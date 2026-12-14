@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0 auto;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+
+}
